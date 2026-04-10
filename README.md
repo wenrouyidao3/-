@@ -15,15 +15,20 @@
     ```bash
     git clone https://github.com/你的用户名/elevator-fault-classification.git
     cd elevator-fault-classification
+
 2.  **一键构建与运行（Docker）**
-    # 构建Docker镜像（会自动完成数据集生成和模型训练）(请确保你的电脑已安装并启动Docker)
-    docker build -t elevator-classifier .
-    # 启动Flask API服务
-    docker run -p 5000:5000 elevator-classifier
+   
+    docker build -t elevator-classifier .   # 构建Docker镜像（会自动完成数据集生成和模型训练）(请确保你的电脑已安装并启动Docker)
+    
+    docker run -p 5000:5000 elevator-classifier  # 启动Flask API服务
+
 3.  **测试API**
     新开一个终端，输入以下命令即可测试：
+
     $body = @{text="电梯运行时出现异常震动"} | ConvertTo-Json
+
     Invoke-RestMethod -Uri http://127.0.0.1:8000/predict -Method Post -ContentType "application/json; charset=utf-8" -Body $body
+
     返回结果示例:
     confidence predicted_label text
     ---------- --------------- ----
