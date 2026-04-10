@@ -13,8 +13,8 @@
 
 1.  **克隆仓库**
     ```bash
-    git clone https://github.com/你的用户名/elevator-fault-classification.git
-    cd elevator-fault-classification
+    git clone https://github.com/wenrouyidao3/-
+    cd -
 
 2.  **一键构建与运行（Docker）**
    
