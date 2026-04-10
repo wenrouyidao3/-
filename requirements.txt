@@ -1,0 +1,8 @@
+torch @ https://download.pytorch.org/whl/cpu/torch-2.2.0%2Bcpu-cp39-cp39-linux_x86_64.whl
+transformers>=4.40
+accelerate>=0.26.0
+pandas
+scikit-learn
+tqdm
+numpy<2
+flask
