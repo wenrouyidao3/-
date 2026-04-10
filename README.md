@@ -14,7 +14,7 @@
 1.  **克隆仓库**
     ```bash
     git clone https://github.com/wenrouyidao3/-
-    cd -
+    cd ./-    # 因为仓库名为短横线，使用 ./- 明确指定当前目录下的 - 文件夹
 
 2.  **一键构建与运行（Docker）**
    
